@@ -1,2 +1,2 @@
 # MindNexus__
-Temáticas nerds
+Aplicativo de temática nerds
