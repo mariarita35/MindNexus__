@@ -1,0 +1,2 @@
+# MindNexus__
+Temáticas nerds
